@@ -1,0 +1,207 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body{
+    background:#fff;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navigation */
+header{
+    background:whitesmoke;
+    padding:20px 10%;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ff69b4;
+    font-weight:bold;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:rgb(142, 142, 243);
+}
+
+.logo{
+    color:#ff69b4;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:0 10%;
+    background:#ffe6f0;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ff69b4;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:rgb(107, 155, 228);
+    color:black;
+}
+
+.profile-img{
+    width:200px;
+    border-radius:20px;
+}
+
+/* Section Titles */
+h1, h2{
+    text-align:center;
+    color:#ff69b4;
+    margin-bottom:30px;
+}
+
+/* About Page */
+.about-page{
+    padding:80px 10%;
+    background:#ffe6f0;
+    text-align:center;
+}
+.about-page h2{
+    margin-bottom:20px;
+    color:#221f20;
+}
+.about-page p{
+    max-width:800px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+/* Card Container */
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+/* Cards */
+.card{
+    background:#ffe5ec;
+    padding:20px;
+    width:250px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* Skills Section */
+.skills{
+    padding:80px 10%;
+    background:#ffe6f0;
+}
+
+/* Projects Section */
+.projects{
+    
+    padding:80px 10%;
+    background:#f0cad9;
+}
+
+.projects .card img{
+    width:400px;
+    height: 150px;;
+    object-fit: cover;
+}
+.projects .card{
+    width:500px;
+    padding:20px;
+}
+
+/* Contact Page */
+.contact{
+    padding:80px 10%;
+    text-align:center;
+    background:#fff0f5;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#ff69b4;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:rgb(235, 111, 159);
+    color:black;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+    margin-top:40px;
+}
